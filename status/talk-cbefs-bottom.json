@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "talk-cbefs-bottom",
+ "title": "CBEFS bottom total alkalinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:33:07Z",
+ "updated": "2026-12-05T19:33:07Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-05T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "talk-cbefs-bottom.json": {
+   "bytes": 829501,
+   "sha256": "ca4625e1685bfe6df771984a659ba553da2a98ecc12fb1d65b4ebff9a2599840"
+  },
+  "talk-cbefs-bottom.v20261205T1200Z.json": {
+   "bytes": 828746
+  },
+  "talk-cbefs-bottom.v20261206T1200Z.json": {
+   "bytes": 828749
+  },
+  "talk-cbefs-bottom.v20261207T1200Z.json": {
+   "bytes": 828742
+  }
+ }
+}

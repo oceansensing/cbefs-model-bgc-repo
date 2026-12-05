@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "ph-cbefs",
+ "title": "CBEFS surface pH",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:33:07Z",
+ "updated": "2026-12-05T19:33:07Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-05T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "ph-cbefs.json": {
+   "bytes": 778233,
+   "sha256": "534262abe00fa0f2b678002cc15026788d763dcf47bcddff9323657c4a57fdd9"
+  },
+  "ph-cbefs.v20261205T1200Z.json": {
+   "bytes": 777514
+  },
+  "ph-cbefs.v20261206T1200Z.json": {
+   "bytes": 777658
+  },
+  "ph-cbefs.v20261207T1200Z.json": {
+   "bytes": 777415
+  }
+ }
+}

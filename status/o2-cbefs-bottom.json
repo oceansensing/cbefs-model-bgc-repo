@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "o2-cbefs-bottom",
+ "title": "CBEFS bottom dissolved oxygen",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:33:07Z",
+ "updated": "2026-12-05T19:33:07Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-05T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "o2-cbefs-bottom.json": {
+   "bytes": 783334,
+   "sha256": "56bbb0097c89188eab3ecba97bb3c44d02077fab80d422333cac9de5f8ed4376"
+  },
+  "o2-cbefs-bottom.v20261205T1200Z.json": {
+   "bytes": 782587
+  },
+  "o2-cbefs-bottom.v20261206T1200Z.json": {
+   "bytes": 782585
+  },
+  "o2-cbefs-bottom.v20261207T1200Z.json": {
+   "bytes": 782584
+  }
+ }
+}

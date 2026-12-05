@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "product": "alkalinity-cbefs",
+ "title": "CBEFS total alkalinity at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:33:07Z",
+ "updated": "2026-12-05T19:33:07Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-05T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "alkalinity-cbefs-0m.json": {
+   "bytes": 829427,
+   "sha256": "8b842116687ceff66dca1bc651fb2cc2c5425e03f4270463e43cb76add7d7354"
+  },
+  "alkalinity-cbefs-0m.v20261205T1200Z.json": {
+   "bytes": 828664
+  },
+  "alkalinity-cbefs-0m.v20261206T1200Z.json": {
+   "bytes": 828661
+  },
+  "alkalinity-cbefs-0m.v20261207T1200Z.json": {
+   "bytes": 828678
+  },
+  "alkalinity-cbefs-10m.json": {
+   "bytes": 790858,
+   "sha256": "bfa5780f04c34728af3e3aa8564e36f5f64bf6336fdf1b03ff7202ba6372128b"
+  },
+  "alkalinity-cbefs-10m.v20261205T1200Z.json": {
+   "bytes": 790091
+  },
+  "alkalinity-cbefs-10m.v20261206T1200Z.json": {
+   "bytes": 790092
+  },
+  "alkalinity-cbefs-10m.v20261207T1200Z.json": {
+   "bytes": 790091
+  },
+  "alkalinity-cbefs-11m.json": {
+   "bytes": 785298,
+   "sha256": "e518de48d659aa1f9ffd1edda4480aab10bace201017d45e3835297a2c19acfc"
+  },
+  "alkalinity-cbefs-11m.v20261205T1200Z.json": {
+   "bytes": 784531
+  },
+  "alkalinity-cbefs-11m.v20261206T1200Z.json": {
+   "bytes": 784530
+  },
+  "alkalinity-cbefs-11m.v20261207T1200Z.json": {
+   "bytes": 784530
+  },
+  "alkalinity-cbefs-13m.json": {
+   "bytes": 778511,
+   "sha256": "8e8bdca90aaecf3687b3a166fd72f0b07bf6743eac45d6e966cb0e0001af1667"
+  },
+  "alkalinity-cbefs-13m.v20261205T1200Z.json": {
+   "bytes": 777744
+  },
+  "alkalinity-cbefs-13m.v20261206T1200Z.json": {
+   "bytes": 777744
+  },
+  "alkalinity-cbefs-13m.v20261207T1200Z.json": {
+   "bytes": 777744
+  },
+  "alkalinity-cbefs-16m.json": {
+   "bytes": 772434,
+   "sha256": "31b44df5dac8f3169102d4000cd211fe3044890a333546a04cc78a107cd30846"
+  },
+  "alkalinity-cbefs-16m.v20261205T1200Z.json": {
+   "bytes": 771667
+  },
+  "alkalinity-cbefs-16m.v20261206T1200Z.json": {
+   "bytes": 771667
+  },
+  "alkalinity-cbefs-16m.v20261207T1200Z.json": {
+   "bytes": 771667
+  },
+  "alkalinity-cbefs-18m.json": {
+   "bytes": 766641,
+   "sha256": "99fd725ed62d3d9336f29938cf1840c495826cd6e8a9252caaa24307e5ce4b08"
+  },
+  "alkalinity-cbefs-18m.v20261205T1200Z.json": {
+   "bytes": 765874
+  },
+  "alkalinity-cbefs-18m.v20261206T1200Z.json": {
+   "bytes": 765874
+  },
+  "alkalinity-cbefs-18m.v20261207T1200Z.json": {
+   "bytes": 765874
+  },
+  "alkalinity-cbefs-22m.json": {
+   "bytes": 760265,
+   "sha256": "07e211a67a9fdca07eacf60d15674d4e4f709e7c06d2660502a433e73be1eaf3"
+  },
+  "alkalinity-cbefs-22m.v20261205T1200Z.json": {
+   "bytes": 759498
+  },
+  "alkalinity-cbefs-22m.v20261206T1200Z.json": {
+   "bytes": 759498
+  },
+  "alkalinity-cbefs-22m.v20261207T1200Z.json": {
+   "bytes": 759498
+  },
+  "alkalinity-cbefs-25m.json": {
+   "bytes": 754140,
+   "sha256": "f821ad3379b13402dca26964a4331ac1affdefea824bd0dab9431681945516c1"
+  },
+  "alkalinity-cbefs-25m.v20261205T1200Z.json": {
+   "bytes": 753373
+  },
+  "alkalinity-cbefs-25m.v20261206T1200Z.json": {
+   "bytes": 753373
+  },
+  "alkalinity-cbefs-25m.v20261207T1200Z.json": {
+   "bytes": 753373
+  },
+  "alkalinity-cbefs-29m.json": {
+   "bytes": 746258,
+   "sha256": "f1632e8a240b495558175a6e5d618ef186fa6798501946febf4baa097959cf0b"
+  },
+  "alkalinity-cbefs-29m.v20261205T1200Z.json": {
+   "bytes": 745491
+  },
+  "alkalinity-cbefs-29m.v20261206T1200Z.json": {
+   "bytes": 745491
+  },
+  "alkalinity-cbefs-29m.v20261207T1200Z.json": {
+   "bytes": 745491
+  },
+  "alkalinity-cbefs-2m.json": {
+   "bytes": 824837,
+   "sha256": "d5541e26994e57973dc47398aa0963eccd8aeea6aa70bb2ae0a7c158f1449884"
+  },
+  "alkalinity-cbefs-2m.v20261205T1200Z.json": {
+   "bytes": 824074
+  },
+  "alkalinity-cbefs-2m.v20261206T1200Z.json": {
+   "bytes": 824080
+  },
+  "alkalinity-cbefs-2m.v20261207T1200Z.json": {
+   "bytes": 824075
+  },
+  "alkalinity-cbefs-34m.json": {
+   "bytes": 739094,
+   "sha256": "c936e5a7c1334de95d69c7b95ba4bf27e8b72bea07714ff846eae558f01c42d0"
+  },
+  "alkalinity-cbefs-34m.v20261205T1200Z.json": {
+   "bytes": 738327
+  },
+  "alkalinity-cbefs-34m.v20261206T1200Z.json": {
+   "bytes": 738327
+  },
+  "alkalinity-cbefs-34m.v20261207T1200Z.json": {
+   "bytes": 738327
+  },
+  "alkalinity-cbefs-3m.json": {
+   "bytes": 817618,
+   "sha256": "8cf583f31e2172a585311d4599b1bf7da7f313a68a407d1ae82ae577226d0223"
+  },
+  "alkalinity-cbefs-3m.v20261205T1200Z.json": {
+   "bytes": 816855
+  },
+  "alkalinity-cbefs-3m.v20261206T1200Z.json": {
+   "bytes": 816854
+  },
+  "alkalinity-cbefs-3m.v20261207T1200Z.json": {
+   "bytes": 816849
+  },
+  "alkalinity-cbefs-40m.json": {
+   "bytes": 737058,
+   "sha256": "67d8d3014d0cf08bd2eed2440384baf530c340090afc220cdaae278528b85e90"
+  },
+  "alkalinity-cbefs-40m.v20261205T1200Z.json": {
+   "bytes": 736291
+  },
+  "alkalinity-cbefs-40m.v20261206T1200Z.json": {
+   "bytes": 736291
+  },
+  "alkalinity-cbefs-40m.v20261207T1200Z.json": {
+   "bytes": 736291
+  },
+  "alkalinity-cbefs-4m.json": {
+   "bytes": 812364,
+   "sha256": "b39a734bd14ae5041b293ed6701fb2f803fb3ed23191507748e844dd1451c484"
+  },
+  "alkalinity-cbefs-4m.v20261205T1200Z.json": {
+   "bytes": 811601
+  },
+  "alkalinity-cbefs-4m.v20261206T1200Z.json": {
+   "bytes": 811603
+  },
+  "alkalinity-cbefs-4m.v20261207T1200Z.json": {
+   "bytes": 811598
+  },
+  "alkalinity-cbefs-5m.json": {
+   "bytes": 807059,
+   "sha256": "2bcacbeffc9fd555d6385b633b5cf5a4cdbd5ef973c2e8a24b8654d168f16d37"
+  },
+  "alkalinity-cbefs-5m.v20261205T1200Z.json": {
+   "bytes": 806296
+  },
+  "alkalinity-cbefs-5m.v20261206T1200Z.json": {
+   "bytes": 806299
+  },
+  "alkalinity-cbefs-5m.v20261207T1200Z.json": {
+   "bytes": 806292
+  },
+  "alkalinity-cbefs-6m.json": {
+   "bytes": 801424,
+   "sha256": "8c04daa769d90eecbfc8727d6dbb82c8c979a2053f1706404bc1590b3eb20701"
+  },
+  "alkalinity-cbefs-6m.v20261205T1200Z.json": {
+   "bytes": 800661
+  },
+  "alkalinity-cbefs-6m.v20261206T1200Z.json": {
+   "bytes": 800660
+  },
+  "alkalinity-cbefs-6m.v20261207T1200Z.json": {
+   "bytes": 800657
+  },
+  "alkalinity-cbefs-8m.json": {
+   "bytes": 796024,
+   "sha256": "724659d1550e7151fffd02a962dd2341685ea72195471c0af2693fe567895d9f"
+  },
+  "alkalinity-cbefs-8m.v20261205T1200Z.json": {
+   "bytes": 795261
+  },
+  "alkalinity-cbefs-8m.v20261206T1200Z.json": {
+   "bytes": 795261
+  },
+  "alkalinity-cbefs-8m.v20261207T1200Z.json": {
+   "bytes": 795258
+  }
+ }
+}

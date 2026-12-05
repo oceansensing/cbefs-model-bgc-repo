@@ -1,0 +1,238 @@
+{
+ "schema": 1,
+ "product": "aragonite-cbefs",
+ "title": "CBEFS aragonite saturation at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T19:33:07Z",
+ "updated": "2026-12-05T19:33:07Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-05T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "aragonite-cbefs-0m.json": {
+   "bytes": 777991,
+   "sha256": "d93d575a2d3aa11602eba60244736fa5b38af894cb0351401b0b32e3e58e1b6e"
+  },
+  "aragonite-cbefs-0m.v20261205T1200Z.json": {
+   "bytes": 777232
+  },
+  "aragonite-cbefs-0m.v20261206T1200Z.json": {
+   "bytes": 777225
+  },
+  "aragonite-cbefs-0m.v20261207T1200Z.json": {
+   "bytes": 777302
+  },
+  "aragonite-cbefs-10m.json": {
+   "bytes": 760839,
+   "sha256": "562ce7cd594620bb3847c023ab30eda70180fa86c6bbe6648441bdda4a9b0b5e"
+  },
+  "aragonite-cbefs-10m.v20261205T1200Z.json": {
+   "bytes": 760076
+  },
+  "aragonite-cbefs-10m.v20261206T1200Z.json": {
+   "bytes": 760132
+  },
+  "aragonite-cbefs-10m.v20261207T1200Z.json": {
+   "bytes": 760178
+  },
+  "aragonite-cbefs-11m.json": {
+   "bytes": 758407,
+   "sha256": "58e8aa11fa5746ffa81557d4228b02b4f5c9b2ea9302c76ef179d06f74f76ee6"
+  },
+  "aragonite-cbefs-11m.v20261205T1200Z.json": {
+   "bytes": 757644
+  },
+  "aragonite-cbefs-11m.v20261206T1200Z.json": {
+   "bytes": 757705
+  },
+  "aragonite-cbefs-11m.v20261207T1200Z.json": {
+   "bytes": 757707
+  },
+  "aragonite-cbefs-13m.json": {
+   "bytes": 755500,
+   "sha256": "f6a863baabab9455d7980c2dcc3db5eba2858276a541fe00683efa741b25e4e4"
+  },
+  "aragonite-cbefs-13m.v20261205T1200Z.json": {
+   "bytes": 754737
+  },
+  "aragonite-cbefs-13m.v20261206T1200Z.json": {
+   "bytes": 754633
+  },
+  "aragonite-cbefs-13m.v20261207T1200Z.json": {
+   "bytes": 754673
+  },
+  "aragonite-cbefs-16m.json": {
+   "bytes": 752713,
+   "sha256": "a91c8129df713de281ff7842e966620a70edb086a94c8061152d7b2736c1e47d"
+  },
+  "aragonite-cbefs-16m.v20261205T1200Z.json": {
+   "bytes": 751950
+  },
+  "aragonite-cbefs-16m.v20261206T1200Z.json": {
+   "bytes": 751970
+  },
+  "aragonite-cbefs-16m.v20261207T1200Z.json": {
+   "bytes": 752030
+  },
+  "aragonite-cbefs-18m.json": {
+   "bytes": 750149,
+   "sha256": "83bc0287702db17fb9efd85d35d89566551bf42a8a561e777ce3ccc20c85f7f4"
+  },
+  "aragonite-cbefs-18m.v20261205T1200Z.json": {
+   "bytes": 749386
+  },
+  "aragonite-cbefs-18m.v20261206T1200Z.json": {
+   "bytes": 749328
+  },
+  "aragonite-cbefs-18m.v20261207T1200Z.json": {
+   "bytes": 749330
+  },
+  "aragonite-cbefs-22m.json": {
+   "bytes": 747321,
+   "sha256": "fa013b7754fbf452db82a3cdc2253d5ecbdd4dfa04682a53201abefbedf3c301"
+  },
+  "aragonite-cbefs-22m.v20261205T1200Z.json": {
+   "bytes": 746558
+  },
+  "aragonite-cbefs-22m.v20261206T1200Z.json": {
+   "bytes": 746488
+  },
+  "aragonite-cbefs-22m.v20261207T1200Z.json": {
+   "bytes": 746587
+  },
+  "aragonite-cbefs-25m.json": {
+   "bytes": 744593,
+   "sha256": "fcfe1d6ef65c7b2245e6f51b5a2097d832036ac590ed1810b52b598647be7427"
+  },
+  "aragonite-cbefs-25m.v20261205T1200Z.json": {
+   "bytes": 743830
+  },
+  "aragonite-cbefs-25m.v20261206T1200Z.json": {
+   "bytes": 743823
+  },
+  "aragonite-cbefs-25m.v20261207T1200Z.json": {
+   "bytes": 743840
+  },
+  "aragonite-cbefs-29m.json": {
+   "bytes": 741095,
+   "sha256": "084c50460484ce487d7bb1c614051ef9e54665c81978682ee662a24667ad5603"
+  },
+  "aragonite-cbefs-29m.v20261205T1200Z.json": {
+   "bytes": 740332
+  },
+  "aragonite-cbefs-29m.v20261206T1200Z.json": {
+   "bytes": 740378
+  },
+  "aragonite-cbefs-29m.v20261207T1200Z.json": {
+   "bytes": 740337
+  },
+  "aragonite-cbefs-2m.json": {
+   "bytes": 775874,
+   "sha256": "b3084e2b2d460bf2cbb0e80352aafeab3229a4e05573f3810b95fd9b16eff817"
+  },
+  "aragonite-cbefs-2m.v20261205T1200Z.json": {
+   "bytes": 775115
+  },
+  "aragonite-cbefs-2m.v20261206T1200Z.json": {
+   "bytes": 775410
+  },
+  "aragonite-cbefs-2m.v20261207T1200Z.json": {
+   "bytes": 775101
+  },
+  "aragonite-cbefs-34m.json": {
+   "bytes": 737934,
+   "sha256": "ae57a0b98e9ed89b902c239b0355d3d8890b11ae5cadbaa41f7c5ab10fe3fec1"
+  },
+  "aragonite-cbefs-34m.v20261205T1200Z.json": {
+   "bytes": 737171
+  },
+  "aragonite-cbefs-34m.v20261206T1200Z.json": {
+   "bytes": 737148
+  },
+  "aragonite-cbefs-34m.v20261207T1200Z.json": {
+   "bytes": 737151
+  },
+  "aragonite-cbefs-3m.json": {
+   "bytes": 772719,
+   "sha256": "13ba1d4763189dc600512101ea7bfabe5bd50b7e0ff6a576e1e7990857cf3290"
+  },
+  "aragonite-cbefs-3m.v20261205T1200Z.json": {
+   "bytes": 771960
+  },
+  "aragonite-cbefs-3m.v20261206T1200Z.json": {
+   "bytes": 772099
+  },
+  "aragonite-cbefs-3m.v20261207T1200Z.json": {
+   "bytes": 771935
+  },
+  "aragonite-cbefs-40m.json": {
+   "bytes": 737002,
+   "sha256": "3b7bb3a6e763c83289598c87a53af9ea952dde97ae2aceccfb98a2527b22246f"
+  },
+  "aragonite-cbefs-40m.v20261205T1200Z.json": {
+   "bytes": 736239
+  },
+  "aragonite-cbefs-40m.v20261206T1200Z.json": {
+   "bytes": 736242
+  },
+  "aragonite-cbefs-40m.v20261207T1200Z.json": {
+   "bytes": 736243
+  },
+  "aragonite-cbefs-4m.json": {
+   "bytes": 770571,
+   "sha256": "aa07bb115452465abbd0569270599e83654b24d900e8725683080e8d5baff0e0"
+  },
+  "aragonite-cbefs-4m.v20261205T1200Z.json": {
+   "bytes": 769812
+  },
+  "aragonite-cbefs-4m.v20261206T1200Z.json": {
+   "bytes": 769577
+  },
+  "aragonite-cbefs-4m.v20261207T1200Z.json": {
+   "bytes": 769721
+  },
+  "aragonite-cbefs-5m.json": {
+   "bytes": 768142,
+   "sha256": "683cd9b02426d113360f381fbcc24507636ca0b1a7e3dad78926ef5c1580f7ea"
+  },
+  "aragonite-cbefs-5m.v20261205T1200Z.json": {
+   "bytes": 767383
+  },
+  "aragonite-cbefs-5m.v20261206T1200Z.json": {
+   "bytes": 767383
+  },
+  "aragonite-cbefs-5m.v20261207T1200Z.json": {
+   "bytes": 767331
+  },
+  "aragonite-cbefs-6m.json": {
+   "bytes": 765679,
+   "sha256": "91a2c38ce3c4edad4c7542a460362b682633da61f8cf1ccd6adb14cdd67dfb0f"
+  },
+  "aragonite-cbefs-6m.v20261205T1200Z.json": {
+   "bytes": 764920
+  },
+  "aragonite-cbefs-6m.v20261206T1200Z.json": {
+   "bytes": 764868
+  },
+  "aragonite-cbefs-6m.v20261207T1200Z.json": {
+   "bytes": 764844
+  },
+  "aragonite-cbefs-8m.json": {
+   "bytes": 763133,
+   "sha256": "27d7d736bfe24303fb53c05ed8eabf959964ca322394de6abf6a2ca556aeb7ee"
+  },
+  "aragonite-cbefs-8m.v20261205T1200Z.json": {
+   "bytes": 762374
+  },
+  "aragonite-cbefs-8m.v20261206T1200Z.json": {
+   "bytes": 762495
+  },
+  "aragonite-cbefs-8m.v20261207T1200Z.json": {
+   "bytes": 762468
+  }
+ }
+}
