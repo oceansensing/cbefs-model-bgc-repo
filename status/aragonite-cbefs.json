@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "product": "aragonite-cbefs",
+ "title": "CBEFS aragonite saturation at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T07:33:59Z",
+ "updated": "2026-12-12T01:41:37Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-11T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "aragonite-cbefs-0m.json": {
+   "bytes": 777783,
+   "sha256": "95ee0f608defa2507b99928214897cab109110864a4d9b9a82d25726055529e9"
+  },
+  "aragonite-cbefs-0m.v20261212T1200Z.json": {
+   "bytes": 777024
+  },
+  "aragonite-cbefs-10m.json": {
+   "bytes": 760886,
+   "sha256": "cc97b552f0a3295769d12a56ed401445e5670d8a63511e99350b47dfcf899d09"
+  },
+  "aragonite-cbefs-10m.v20261212T1200Z.json": {
+   "bytes": 760123
+  },
+  "aragonite-cbefs-11m.json": {
+   "bytes": 758410,
+   "sha256": "ee16873787947c29386f549d24c30a96742fdc7525edf9ed8b0dc47d0c419aca"
+  },
+  "aragonite-cbefs-11m.v20261212T1200Z.json": {
+   "bytes": 757647
+  },
+  "aragonite-cbefs-13m.json": {
+   "bytes": 755500,
+   "sha256": "c064d57ee19d34b26a3c64b0b1eb483b353bb7b5b2b82a08497233c1583e766f"
+  },
+  "aragonite-cbefs-13m.v20261212T1200Z.json": {
+   "bytes": 754737
+  },
+  "aragonite-cbefs-16m.json": {
+   "bytes": 752707,
+   "sha256": "37fce16b1028934dff931e3ee71404a34461750365d0b0485c0079e988fc6141"
+  },
+  "aragonite-cbefs-16m.v20261212T1200Z.json": {
+   "bytes": 751944
+  },
+  "aragonite-cbefs-18m.json": {
+   "bytes": 750255,
+   "sha256": "11328a68fc9141c3d83eef7ba946cc1f5daf407afbf22524a1c28f312dcef5c6"
+  },
+  "aragonite-cbefs-18m.v20261212T1200Z.json": {
+   "bytes": 749492
+  },
+  "aragonite-cbefs-22m.json": {
+   "bytes": 747301,
+   "sha256": "12210d24736e571b65e496c62dc5512a4e6c4162720a1f91662eaeb7af5988e3"
+  },
+  "aragonite-cbefs-22m.v20261212T1200Z.json": {
+   "bytes": 746538
+  },
+  "aragonite-cbefs-25m.json": {
+   "bytes": 744560,
+   "sha256": "f191442277ebc752f8238cbaf59197fe6388c349c8674cf90d7277e9f98d8493"
+  },
+  "aragonite-cbefs-25m.v20261212T1200Z.json": {
+   "bytes": 743797
+  },
+  "aragonite-cbefs-29m.json": {
+   "bytes": 741081,
+   "sha256": "d9021e5ea2cad2f1a6a4b5bae86c6ba9b329e19755935e1eaa80fa394229376a"
+  },
+  "aragonite-cbefs-29m.v20261212T1200Z.json": {
+   "bytes": 740318
+  },
+  "aragonite-cbefs-2m.json": {
+   "bytes": 775841,
+   "sha256": "b033dbd906d6a3d9863ba13735bb99ea34da9af51b7a75bf316fb65f142aa75d"
+  },
+  "aragonite-cbefs-2m.v20261212T1200Z.json": {
+   "bytes": 775082
+  },
+  "aragonite-cbefs-34m.json": {
+   "bytes": 737917,
+   "sha256": "ba8555835a9a3e674247e94a0d3d396ed4d7affaa49cc0d3d7be3288e0f47ce1"
+  },
+  "aragonite-cbefs-34m.v20261212T1200Z.json": {
+   "bytes": 737154
+  },
+  "aragonite-cbefs-3m.json": {
+   "bytes": 772641,
+   "sha256": "a99321fa029f84c0c312d26e310ed3ff94f42d7a42a5a08bc7cbc403b676ca36"
+  },
+  "aragonite-cbefs-3m.v20261212T1200Z.json": {
+   "bytes": 771882
+  },
+  "aragonite-cbefs-40m.json": {
+   "bytes": 737006,
+   "sha256": "93f7e2634db72c41e427c68c53b2f97746359d65d21bf726206a250dc5a5cdec"
+  },
+  "aragonite-cbefs-40m.v20261212T1200Z.json": {
+   "bytes": 736243
+  },
+  "aragonite-cbefs-4m.json": {
+   "bytes": 770377,
+   "sha256": "ce1da13779199f706c1a1cdf860246c358232a5db30a2f58a447021f1ddedeca"
+  },
+  "aragonite-cbefs-4m.v20261212T1200Z.json": {
+   "bytes": 769618
+  },
+  "aragonite-cbefs-5m.json": {
+   "bytes": 768103,
+   "sha256": "50c78f3f1bb5353765825260989dfc2f7cf61fec3c0912afc9bd5d83cae6712b"
+  },
+  "aragonite-cbefs-5m.v20261212T1200Z.json": {
+   "bytes": 767344
+  },
+  "aragonite-cbefs-6m.json": {
+   "bytes": 765618,
+   "sha256": "e540df533ca4f553024937cc0f8bc066436f2c586571ed1c6f9140885ba66bc1"
+  },
+  "aragonite-cbefs-6m.v20261212T1200Z.json": {
+   "bytes": 764859
+  },
+  "aragonite-cbefs-8m.json": {
+   "bytes": 763205,
+   "sha256": "8b8a2186c8c2ceb0eb5fda67e113b1074e460b4e1b897eb5abce4d23bd1cbaa8"
+  },
+  "aragonite-cbefs-8m.v20261212T1200Z.json": {
+   "bytes": 762446
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "product": "oxygen-cbefs",
+ "title": "CBEFS dissolved oxygen at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T07:33:59Z",
+ "updated": "2026-12-12T01:41:37Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-11T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "oxygen-cbefs-0m.json": {
+   "bytes": 783360,
+   "sha256": "d2f01ec3f236999334e5dd5e0078c4de03c2a9cf63cdc5183d0149498061aed3"
+  },
+  "oxygen-cbefs-0m.v20261212T1200Z.json": {
+   "bytes": 782613
+  },
+  "oxygen-cbefs-10m.json": {
+   "bytes": 763905,
+   "sha256": "6ee977bd65bb69428bbd303d8aa2f0c19d5c90dc8eba271a03530efe2e456434"
+  },
+  "oxygen-cbefs-10m.v20261212T1200Z.json": {
+   "bytes": 763154
+  },
+  "oxygen-cbefs-11m.json": {
+   "bytes": 761124,
+   "sha256": "4a15404a04396702bcd0d734b1911cdf157f8777048ec48d30e5d58c51e87f90"
+  },
+  "oxygen-cbefs-11m.v20261212T1200Z.json": {
+   "bytes": 760373
+  },
+  "oxygen-cbefs-13m.json": {
+   "bytes": 757731,
+   "sha256": "bfae9f8f9c0d624c7a3388dd197215d84fd4a83d22e0e7b922dd77f56615f456"
+  },
+  "oxygen-cbefs-13m.v20261212T1200Z.json": {
+   "bytes": 756980
+  },
+  "oxygen-cbefs-16m.json": {
+   "bytes": 754692,
+   "sha256": "ff10a4a895207d320e52e667a8ba460a751a3c793af5e7b61e7c2d24f731a30c"
+  },
+  "oxygen-cbefs-16m.v20261212T1200Z.json": {
+   "bytes": 753941
+  },
+  "oxygen-cbefs-18m.json": {
+   "bytes": 751795,
+   "sha256": "e13b52f0688e9194ba00d19feb63bcdb416bb4ca9e06b5ef1b409698ab5f16d0"
+  },
+  "oxygen-cbefs-18m.v20261212T1200Z.json": {
+   "bytes": 751044
+  },
+  "oxygen-cbefs-22m.json": {
+   "bytes": 748607,
+   "sha256": "b80182fd3afb278f02f753d6aea92ba3ae3b052e54776f66eb2bff9b93ae1f53"
+  },
+  "oxygen-cbefs-22m.v20261212T1200Z.json": {
+   "bytes": 747856
+  },
+  "oxygen-cbefs-25m.json": {
+   "bytes": 745545,
+   "sha256": "69b474080d3be4eef619ce291739a579f06b907b672c0232f16df52f71dd411b"
+  },
+  "oxygen-cbefs-25m.v20261212T1200Z.json": {
+   "bytes": 744794
+  },
+  "oxygen-cbefs-29m.json": {
+   "bytes": 741604,
+   "sha256": "82a70133e3965963fd2ef80cc38a8b9d4c1796df6ba0946ba3369d7619443bf1"
+  },
+  "oxygen-cbefs-29m.v20261212T1200Z.json": {
+   "bytes": 740853
+  },
+  "oxygen-cbefs-2m.json": {
+   "bytes": 781031,
+   "sha256": "62aea2f0f55141d0014581e846e2c162cec19b588b957c9c2569f38a95970f25"
+  },
+  "oxygen-cbefs-2m.v20261212T1200Z.json": {
+   "bytes": 780284
+  },
+  "oxygen-cbefs-34m.json": {
+   "bytes": 738022,
+   "sha256": "b2ca0b3412cc56901b117e7b5b3090ed4771c6e19ddc1933a9b98103b8e3522c"
+  },
+  "oxygen-cbefs-34m.v20261212T1200Z.json": {
+   "bytes": 737271
+  },
+  "oxygen-cbefs-3m.json": {
+   "bytes": 777393,
+   "sha256": "76268ea2f1113b5cdf92064ae7807011d61bea1cbd2e385737deb0e6b6b31042"
+  },
+  "oxygen-cbefs-3m.v20261212T1200Z.json": {
+   "bytes": 776646
+  },
+  "oxygen-cbefs-40m.json": {
+   "bytes": 737004,
+   "sha256": "6515883e3ec641bf116df7aee44d5f2ed4ca2e998877dc113235f6380b38e13d"
+  },
+  "oxygen-cbefs-40m.v20261212T1200Z.json": {
+   "bytes": 736253
+  },
+  "oxygen-cbefs-4m.json": {
+   "bytes": 774743,
+   "sha256": "18b5813670f494e113d753237dc337bb97deac62f656914e87f49a06c85cf40d"
+  },
+  "oxygen-cbefs-4m.v20261212T1200Z.json": {
+   "bytes": 773996
+  },
+  "oxygen-cbefs-5m.json": {
+   "bytes": 772056,
+   "sha256": "a881ba2c14673ed9d1131a89a96eacb3d43c06c2c7b24024cefdcdf4fa4cc31b"
+  },
+  "oxygen-cbefs-5m.v20261212T1200Z.json": {
+   "bytes": 771309
+  },
+  "oxygen-cbefs-6m.json": {
+   "bytes": 769205,
+   "sha256": "df9cdb87e76c8bd5cf9c04265e1e0ea114562913eaba6fff8dc3ee2153b9313b"
+  },
+  "oxygen-cbefs-6m.v20261212T1200Z.json": {
+   "bytes": 768458
+  },
+  "oxygen-cbefs-8m.json": {
+   "bytes": 766493,
+   "sha256": "44f0150fd6cfd6fa075da2c7b4fef115810c41cb072600589bdb40f04b0c81ae"
+  },
+  "oxygen-cbefs-8m.v20261212T1200Z.json": {
+   "bytes": 765746
+  }
+ }
+}

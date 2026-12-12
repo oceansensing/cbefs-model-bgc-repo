@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "omega-cbefs-bottom",
+ "title": "CBEFS bottom aragonite saturation",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T07:33:59Z",
+ "updated": "2026-12-12T01:41:37Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-11T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "omega-cbefs-bottom.json": {
+   "bytes": 777953,
+   "sha256": "03e453ee19e1ee04d4eefb13208e91e88b697d261156e569e8d0f41b6e5ce1c8"
+  },
+  "omega-cbefs-bottom.v20261212T1200Z.json": {
+   "bytes": 777194
+  }
+ }
+}

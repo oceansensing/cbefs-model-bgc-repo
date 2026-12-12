@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "o2-cbefs",
+ "title": "CBEFS surface dissolved oxygen",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T07:33:59Z",
+ "updated": "2026-12-12T01:41:37Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-11T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "o2-cbefs.json": {
+   "bytes": 783319,
+   "sha256": "9ed5efd3e3d25a4d16e3247309661cb52156f127b1b4015b40a681ada3256e7a"
+  },
+  "o2-cbefs.v20261212T1200Z.json": {
+   "bytes": 782600
+  }
+ }
+}
