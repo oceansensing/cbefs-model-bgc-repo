@@ -1,0 +1,24 @@
+{
+ "schema": 1,
+ "product": "ph-cbefs-bottom",
+ "title": "CBEFS bottom pH",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T13:35:03Z",
+ "updated": "2026-12-19T07:34:10Z",
+ "hour": "2026-12-19T12:00:00Z",
+ "modelRun": "2026-12-18T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-19T12:00:00Z"
+ ],
+ "files": {
+  "ph-cbefs-bottom.json": {
+   "bytes": 778056,
+   "sha256": "1c1131800d1bf4020aa4166cb619c96270c6084e4444dfe23186067ae34eaedd"
+  },
+  "ph-cbefs-bottom.v20261219T1200Z.json": {
+   "bytes": 777309
+  }
+ }
+}
