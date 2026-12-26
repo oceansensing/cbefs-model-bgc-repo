@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "talk-cbefs",
+ "title": "CBEFS surface total alkalinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T13:33:24Z",
+ "began": "2026-12-26T13:33:04Z",
+ "updated": "2026-12-26T01:34:59Z",
+ "hour": "2026-12-26T12:00:00Z",
+ "modelRun": "2026-12-24T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2026-12-26T12:00:00Z"
+ ],
+ "files": {
+  "talk-cbefs.json": {
+   "bytes": 829184,
+   "sha256": "f9edead8d399aa3f696f24690fe903de353a290d347316f5bf5ea0f3d5a4ffe9"
+  },
+  "talk-cbefs.v20261226T1200Z.json": {
+   "bytes": 828457
+  }
+ }
+}
