@@ -1,0 +1,137 @@
+{
+ "schema": 1,
+ "product": "acidity-cbefs",
+ "title": "CBEFS pH at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T13:32:50Z",
+ "began": "2027-01-02T13:32:38Z",
+ "updated": "2027-01-02T01:34:28Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-01T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "acidity-cbefs-0m.json": {
+   "bytes": 778346,
+   "sha256": "c7ecd50e23d0f87d2992c6ac95a7537ebc89b1d47eae5ba3f679304b346c97c0"
+  },
+  "acidity-cbefs-0m.v20270102T1200Z.json": {
+   "bytes": 777595
+  },
+  "acidity-cbefs-10m.json": {
+   "bytes": 760994,
+   "sha256": "99f46d87549d1a7adf6778e1f997a98d154a89e506c0786150d68567e138ffc9"
+  },
+  "acidity-cbefs-10m.v20270102T1200Z.json": {
+   "bytes": 760239
+  },
+  "acidity-cbefs-11m.json": {
+   "bytes": 758501,
+   "sha256": "287a0b641dc0d112e6c733f5e2e566e5bb6e9cad8cb34a4f2455d70f91b36850"
+  },
+  "acidity-cbefs-11m.v20270102T1200Z.json": {
+   "bytes": 757746
+  },
+  "acidity-cbefs-13m.json": {
+   "bytes": 755488,
+   "sha256": "4555890c45c2554ec8ab2c1825e3077ff842c1e26c581729d2d91a6314efe8b0"
+  },
+  "acidity-cbefs-13m.v20270102T1200Z.json": {
+   "bytes": 754733
+  },
+  "acidity-cbefs-16m.json": {
+   "bytes": 752800,
+   "sha256": "f2029de8b6dedc26e3f7ad9d771b0f61fa8b313767b4288698168442d59a3f7a"
+  },
+  "acidity-cbefs-16m.v20270102T1200Z.json": {
+   "bytes": 752045
+  },
+  "acidity-cbefs-18m.json": {
+   "bytes": 749812,
+   "sha256": "e056dca5ecc94b73a02ec2b620cd19d0186ca17d9832aa1755fec7f1943a3ab0"
+  },
+  "acidity-cbefs-18m.v20270102T1200Z.json": {
+   "bytes": 749057
+  },
+  "acidity-cbefs-22m.json": {
+   "bytes": 747290,
+   "sha256": "648d1d68f18a8bee52e8e49cdb3c351eaee384a1912b8049af2cae566d9849b5"
+  },
+  "acidity-cbefs-22m.v20270102T1200Z.json": {
+   "bytes": 746535
+  },
+  "acidity-cbefs-25m.json": {
+   "bytes": 744535,
+   "sha256": "fbefdf293f99d8a6aee8510a779820299b1c4c9fe0a25360cb94741d13693a84"
+  },
+  "acidity-cbefs-25m.v20270102T1200Z.json": {
+   "bytes": 743780
+  },
+  "acidity-cbefs-29m.json": {
+   "bytes": 741059,
+   "sha256": "a94910ec3b5df88c5c026d9839010d187cd62190261534e32cc47e70d73299d3"
+  },
+  "acidity-cbefs-29m.v20270102T1200Z.json": {
+   "bytes": 740304
+  },
+  "acidity-cbefs-2m.json": {
+   "bytes": 776293,
+   "sha256": "6b343b7dfef77590d2b22e5dc63a1393eb933f065d4bc8370c239d5a584f2242"
+  },
+  "acidity-cbefs-2m.v20270102T1200Z.json": {
+   "bytes": 775542
+  },
+  "acidity-cbefs-34m.json": {
+   "bytes": 737901,
+   "sha256": "b93ba0f1de49eed41a18c2c68c55f4f29058332031ef1db5efb4c33b5639a5d1"
+  },
+  "acidity-cbefs-34m.v20270102T1200Z.json": {
+   "bytes": 737146
+  },
+  "acidity-cbefs-3m.json": {
+   "bytes": 773164,
+   "sha256": "8912b74df85fd1f719eb0263c973fa25e0c0d25269d3a91b9dc8626b2fe1d4e8"
+  },
+  "acidity-cbefs-3m.v20270102T1200Z.json": {
+   "bytes": 772413
+  },
+  "acidity-cbefs-40m.json": {
+   "bytes": 736993,
+   "sha256": "513934186560beb571a660e63a90af18a7e518575951a6857cbcde9e14fc990b"
+  },
+  "acidity-cbefs-40m.v20270102T1200Z.json": {
+   "bytes": 736238
+  },
+  "acidity-cbefs-4m.json": {
+   "bytes": 770660,
+   "sha256": "7d9bc67604e20584752a7170ca56f682dbb00b36ce3b09e50b9cab3f0016b59b"
+  },
+  "acidity-cbefs-4m.v20270102T1200Z.json": {
+   "bytes": 769909
+  },
+  "acidity-cbefs-5m.json": {
+   "bytes": 768418,
+   "sha256": "d614095d9b2adf91231d0ba7329cd0855a38219ed4c9d430d451ffb9c1bd2a10"
+  },
+  "acidity-cbefs-5m.v20270102T1200Z.json": {
+   "bytes": 767667
+  },
+  "acidity-cbefs-6m.json": {
+   "bytes": 765924,
+   "sha256": "97957885a986daa2eddbe9193f5650638bc639d0d8e0a9e0d4342695ad0f3764"
+  },
+  "acidity-cbefs-6m.v20270102T1200Z.json": {
+   "bytes": 765173
+  },
+  "acidity-cbefs-8m.json": {
+   "bytes": 763528,
+   "sha256": "3dad6ec9a83b9879e8c1ca2ec04bafcf00ac11e98674cae1f275709e31849ef1"
+  },
+  "acidity-cbefs-8m.v20270102T1200Z.json": {
+   "bytes": 762777
+  }
+ }
+}

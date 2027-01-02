@@ -1,0 +1,137 @@
+{
+ "schema": 1,
+ "product": "aragonite-cbefs",
+ "title": "CBEFS aragonite saturation at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T13:32:50Z",
+ "began": "2027-01-02T13:32:38Z",
+ "updated": "2027-01-02T01:34:28Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-01T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "aragonite-cbefs-0m.json": {
+   "bytes": 776528,
+   "sha256": "dcd1864d1268ec22876a91f9068d694ccb44e802ed26be9e62f1f4ae280f953a"
+  },
+  "aragonite-cbefs-0m.v20270102T1200Z.json": {
+   "bytes": 775769
+  },
+  "aragonite-cbefs-10m.json": {
+   "bytes": 760813,
+   "sha256": "653c6279e1b338b1036b09251d134848351bab54b97bea343133c382b0fcf435"
+  },
+  "aragonite-cbefs-10m.v20270102T1200Z.json": {
+   "bytes": 760050
+  },
+  "aragonite-cbefs-11m.json": {
+   "bytes": 758392,
+   "sha256": "9d1331b41ca7d36afad696b19eeb31acd30050f2945c107b2f672ebb22d8b68c"
+  },
+  "aragonite-cbefs-11m.v20270102T1200Z.json": {
+   "bytes": 757629
+  },
+  "aragonite-cbefs-13m.json": {
+   "bytes": 755361,
+   "sha256": "1170242e0798ba1a8ff5c915a0936a6a9a1d393373e0865ec55f61a55b91df8a"
+  },
+  "aragonite-cbefs-13m.v20270102T1200Z.json": {
+   "bytes": 754598
+  },
+  "aragonite-cbefs-16m.json": {
+   "bytes": 752829,
+   "sha256": "bd37c707c69fa8a0e5e76eb5b824752a6a068d1896b789f1e89894ca3da0a348"
+  },
+  "aragonite-cbefs-16m.v20270102T1200Z.json": {
+   "bytes": 752066
+  },
+  "aragonite-cbefs-18m.json": {
+   "bytes": 750130,
+   "sha256": "f8ad66b090f0a5a51ed1bdbbc73b675897f5d12c35f990bd775dbbad9078d940"
+  },
+  "aragonite-cbefs-18m.v20270102T1200Z.json": {
+   "bytes": 749367
+  },
+  "aragonite-cbefs-22m.json": {
+   "bytes": 747329,
+   "sha256": "1c05a9490dc3607e71b0e93b4b70449680cebac1e4ce3f20940796f2281f1f4e"
+  },
+  "aragonite-cbefs-22m.v20270102T1200Z.json": {
+   "bytes": 746566
+  },
+  "aragonite-cbefs-25m.json": {
+   "bytes": 744570,
+   "sha256": "d4a896d07942e1c9dc3c1e04e3275efc750f5d5d1cdba1659b7ea65d9b2be067"
+  },
+  "aragonite-cbefs-25m.v20270102T1200Z.json": {
+   "bytes": 743807
+  },
+  "aragonite-cbefs-29m.json": {
+   "bytes": 741082,
+   "sha256": "b48afb2d1154cb47f4ad8150273328209febcb9edfccac3c85f5dfdd19d3d28d"
+  },
+  "aragonite-cbefs-29m.v20270102T1200Z.json": {
+   "bytes": 740319
+  },
+  "aragonite-cbefs-2m.json": {
+   "bytes": 774771,
+   "sha256": "b5fd1c4ba75577d6d01374698f589ac26c42fcd6bd89f84be19946a339fc9096"
+  },
+  "aragonite-cbefs-2m.v20270102T1200Z.json": {
+   "bytes": 774012
+  },
+  "aragonite-cbefs-34m.json": {
+   "bytes": 737918,
+   "sha256": "77ed1993eb0ca058fd63f74c2a8d111148bf8bf0f8ea447bcb17a39fc3180cd7"
+  },
+  "aragonite-cbefs-34m.v20270102T1200Z.json": {
+   "bytes": 737155
+  },
+  "aragonite-cbefs-3m.json": {
+   "bytes": 771916,
+   "sha256": "fba2dc4f49ce39cee47a0a785d4ad0fbc1a0f1ed0cac59b02b448b108cc7f37d"
+  },
+  "aragonite-cbefs-3m.v20270102T1200Z.json": {
+   "bytes": 771157
+  },
+  "aragonite-cbefs-40m.json": {
+   "bytes": 737003,
+   "sha256": "3b3a67c73213e2c9781e33fc0a03a991fdb587071aad7a9de0baf069dfa54695"
+  },
+  "aragonite-cbefs-40m.v20270102T1200Z.json": {
+   "bytes": 736240
+  },
+  "aragonite-cbefs-4m.json": {
+   "bytes": 769861,
+   "sha256": "10123ba47fbc0d919854fa08d7e21a6d757a417f4f81b2e2b164c53b0ceb1dcb"
+  },
+  "aragonite-cbefs-4m.v20270102T1200Z.json": {
+   "bytes": 769102
+  },
+  "aragonite-cbefs-5m.json": {
+   "bytes": 767824,
+   "sha256": "194c76c8d21d3d9bea372e8f69bc5e50574dbd565d857caf37075d6a58eb8ec3"
+  },
+  "aragonite-cbefs-5m.v20270102T1200Z.json": {
+   "bytes": 767065
+  },
+  "aragonite-cbefs-6m.json": {
+   "bytes": 765383,
+   "sha256": "eecc04b83287627608a322238e74a88b44e15abb5dbd39e705a61120ddbab50c"
+  },
+  "aragonite-cbefs-6m.v20270102T1200Z.json": {
+   "bytes": 764624
+  },
+  "aragonite-cbefs-8m.json": {
+   "bytes": 763050,
+   "sha256": "2afb31df4f2942761a325c43721b5933882275e14239328a35b63d5c8d52d3ef"
+  },
+  "aragonite-cbefs-8m.v20270102T1200Z.json": {
+   "bytes": 762291
+  }
+ }
+}

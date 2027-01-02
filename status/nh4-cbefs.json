@@ -1,0 +1,137 @@
+{
+ "schema": 1,
+ "product": "nh4-cbefs",
+ "title": "CBEFS ammonium at Mercator's depths",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T13:32:50Z",
+ "began": "2027-01-02T13:32:38Z",
+ "updated": "2027-01-02T01:34:28Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-01T00:00:00Z",
+ "source": "Chesapeake Bay Environmental Forecast System (CBEFS), Virginia Institute of Marine Science",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "nh4-cbefs-0m.json": {
+   "bytes": 733524,
+   "sha256": "920191f65a3b1b4f1fba57b8b2998670d532b9bf7484d96587fa3753cad865ab"
+  },
+  "nh4-cbefs-0m.v20270102T1200Z.json": {
+   "bytes": 732789
+  },
+  "nh4-cbefs-10m.json": {
+   "bytes": 734288,
+   "sha256": "1f6c1593d06a3c2d46c63eeed0649730885f06657c579dddc3be8ec2311d6b2e"
+  },
+  "nh4-cbefs-10m.v20270102T1200Z.json": {
+   "bytes": 733549
+  },
+  "nh4-cbefs-11m.json": {
+   "bytes": 734535,
+   "sha256": "1e5e10eab9c9531705553f6799216e15a41e43c0a7ccc0cc0dccc8c44db964e9"
+  },
+  "nh4-cbefs-11m.v20270102T1200Z.json": {
+   "bytes": 733796
+  },
+  "nh4-cbefs-13m.json": {
+   "bytes": 734948,
+   "sha256": "8229795eb01c0388224e96ec3c6384c9c66eab639931e0578d76bd3ee3c071b0"
+  },
+  "nh4-cbefs-13m.v20270102T1200Z.json": {
+   "bytes": 734209
+  },
+  "nh4-cbefs-16m.json": {
+   "bytes": 735230,
+   "sha256": "b6d6dfda8e34b9d1965bca6ba746111d5243509c47381b2c7dec35f2153da83a"
+  },
+  "nh4-cbefs-16m.v20270102T1200Z.json": {
+   "bytes": 734491
+  },
+  "nh4-cbefs-18m.json": {
+   "bytes": 735497,
+   "sha256": "ca44154c844d33a1d8361d365021fda9544a895149da71dde7b92e84e1b1d921"
+  },
+  "nh4-cbefs-18m.v20270102T1200Z.json": {
+   "bytes": 734758
+  },
+  "nh4-cbefs-22m.json": {
+   "bytes": 735820,
+   "sha256": "0e0dc1fafecbef81e74e1303b7e0d45a2591cff61328ac63f19ac76d5149ae65"
+  },
+  "nh4-cbefs-22m.v20270102T1200Z.json": {
+   "bytes": 735081
+  },
+  "nh4-cbefs-25m.json": {
+   "bytes": 736091,
+   "sha256": "8ff4a6fdf990782ae0c1a78d7e9b3c49346f765d974e7fa624e4ef7897288940"
+  },
+  "nh4-cbefs-25m.v20270102T1200Z.json": {
+   "bytes": 735352
+  },
+  "nh4-cbefs-29m.json": {
+   "bytes": 736477,
+   "sha256": "f738a58ee931a1215f0995a40616db8d285360a89702de6ef755a876af350c84"
+  },
+  "nh4-cbefs-29m.v20270102T1200Z.json": {
+   "bytes": 735738
+  },
+  "nh4-cbefs-2m.json": {
+   "bytes": 733496,
+   "sha256": "5d435a1ad185f06a3ca174d3ddfc6fbeb2289d780fc590268b21f1bcf5ccff11"
+  },
+  "nh4-cbefs-2m.v20270102T1200Z.json": {
+   "bytes": 732761
+  },
+  "nh4-cbefs-34m.json": {
+   "bytes": 736848,
+   "sha256": "d138255ff2077ce6b5de9a7fef83b43951ab0d7ed7ec57b266d28008c305c847"
+  },
+  "nh4-cbefs-34m.v20270102T1200Z.json": {
+   "bytes": 736109
+  },
+  "nh4-cbefs-3m.json": {
+   "bytes": 733577,
+   "sha256": "f7dd71a2d5098cfb0100b20e5ad44789c9a2d4408236918f3db2429ac61c1e55"
+  },
+  "nh4-cbefs-3m.v20270102T1200Z.json": {
+   "bytes": 732842
+  },
+  "nh4-cbefs-40m.json": {
+   "bytes": 736946,
+   "sha256": "265efeae9d773737fad688d16e1dac563a6cef93cdee2f08222e30c4ab2a5e1a"
+  },
+  "nh4-cbefs-40m.v20270102T1200Z.json": {
+   "bytes": 736207
+  },
+  "nh4-cbefs-4m.json": {
+   "bytes": 733779,
+   "sha256": "8e730ebe2de3891d0b5d4f33467e703ba83f32591a13cf9eb3117da812727d7e"
+  },
+  "nh4-cbefs-4m.v20270102T1200Z.json": {
+   "bytes": 733044
+  },
+  "nh4-cbefs-5m.json": {
+   "bytes": 733791,
+   "sha256": "b368d95eed5f4fadd4a4b21472924c74e65e0dccfda730ed8cd480ad4b1f8298"
+  },
+  "nh4-cbefs-5m.v20270102T1200Z.json": {
+   "bytes": 733056
+  },
+  "nh4-cbefs-6m.json": {
+   "bytes": 733940,
+   "sha256": "9089945ec4b69b08677785beff7c6535a285ff6eb7685f73cbd900bdf41a700e"
+  },
+  "nh4-cbefs-6m.v20270102T1200Z.json": {
+   "bytes": 733205
+  },
+  "nh4-cbefs-8m.json": {
+   "bytes": 734072,
+   "sha256": "2db50e05f6108f9ec651e3f5c62feda01b54bf15d13963c757bd439f981c41a6"
+  },
+  "nh4-cbefs-8m.v20270102T1200Z.json": {
+   "bytes": 733337
+  }
+ }
+}
